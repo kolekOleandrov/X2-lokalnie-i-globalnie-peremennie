@@ -1,0 +1,1 @@
+# X2-lokalnie-i-globalnie-peremennie
